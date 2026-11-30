@@ -48,7 +48,7 @@
 @p lane-3
 围棋|wéiqí 的|de 规则|guīzé 非常|fēicháng 简单|jiǎndān 。
 > The rules of Go are very simple.
-棋盘|qípán 上|shàng 有|yǒu 十九|shíjiǔ 条|tiáo 横线|héngxiàn|horizontal_line 、 十九|shíjiǔ 条|tiáo 直线|zhíxiàn|vertical_line ， 一共|yīgòng 有|yǒu 三百六十一|sānbǎi_liùshíyī 个|gè 交叉点|jiāochādiǎn|intersection|J 。
+棋盘|qípán 上|shàng 有|yǒu 十九|shíjiǔ 条|tiáo 横线|héngxiàn|horizontal_line 、 十九|shíjiǔ 条|tiáo 竖线|shùxiàn|vertical_line ， 一共|yīgòng 有|yǒu 三百六十一|sānbǎi_liùshíyī 个|gè 交叉点|jiāochādiǎn|intersection|J 。
 > The board has nineteen horizontal lines and nineteen vertical ones, making three hundred and sixty-one intersections in all.
 两|liǎng 个|gè 人|rén 一|yī 个|gè 拿|ná 黑子|hēizǐ ， 一|yī 个|gè 拿|ná 白子|báizǐ ， 你|nǐ 一|yī 步|bù ， 我|wǒ 一|yī 步|bù ， 把|bǎ 棋子|qízǐ 放|fàng 在|zài 点|diǎn 上|shàng ， 最后|zuìhòu 谁|shéi 围|wéi 住|zhù 的|de 地方|dìfang 大|dà ， 谁|shéi 就|jiù 赢|yíng 。
 > Two people, one with black stones and one with white, take turns placing stones on the points, and in the end whoever has surrounded more territory wins.
@@ -214,7 +214,7 @@
 > This summer, the landlord came.
 他|tā 说|shuō ， 这|zhè 一带|yīdài 要|yào 改造|gǎizào ， 房子|fángzi 要|yào 重新|chóngxīn 装修|zhuāngxiū ， 明年|míngnián 房租|fángzū 要|yào 涨|zhǎng 一|yī 倍|bèi 。
 > He said the whole area was going to be redeveloped and the building renovated, and next year the rent would double.
-这|zhè 几|jǐ 年|nián ， 棋馆|qíguǎn 只|zhǐ 靠|kào 几|jǐ 个|gè 学生|xuésheng 的|de 学费|xuéfèi 支撑|zhīchēng|to_keep_going 着|zhe 。 就是说|jiùshìshuō ， 棋馆|qíguǎn 一|yī 年|nián 的|de 收入|shōurù ， 连|lián 半|bàn 年|nián 的|de 房租|fángzū 也|yě 交|jiāo 不|bù 起|qǐ 。
+这|zhè 几|jǐ 年|nián ， 棋馆|qíguǎn 只|zhǐ 靠|kào 几|jǐ 个|gè 学生|xuésheng 的|de 学费|xuéfèi 支撑|zhīchēng|to_keep_going 着|zhe 。 就是说|jiùshìshuō ， 棋馆|qíguǎn 一|yī 年|nián 的|de 收入|shōurù ， 连|lián 半|bàn 年|nián 的|de 房租|fángzū 也|yě 不够|bùgòu 交|jiāo 。
 > For years the club had been kept going only by a few students' fees. In other words, a whole year's income from the club would not even cover six months' rent.
 房东|fángdōng 走|zǒu 了|le 以后|yǐhòu ， 钱|Qián 老师|lǎoshī 在|zài 门口|ménkǒu 坐|zuò 了|le 一|yī 个|gè 下午|xiàwǔ ， 看|kàn 着|zhe 巷子|xiàngzi 里|lǐ 的|de 人|rén 来来往往|láiláiwǎngwǎng|to_come_and_go ， 不时|bùshí 叹气|tànqì|to_sigh 。
 > After the landlord left, Teacher Qian sat by the door all afternoon, watching people come and go in the lane and sighing now and then.
@@ -438,8 +438,8 @@
 > As for whether Lin Yuan won or lost that game in the end, Teacher Qian did not much care. But he felt a little proud.
 他|tā 只|zhǐ 记得|jìde 比赛|bǐsài 结束|jiéshù 以后|yǐhòu ， 有|yǒu 记者|jìzhě 问|wèn 林远|Lín_Yuǎn 为什么|wèishénme 那样|nàyàng 下|xià 。
 > All he remembered was that after the game a reporter asked Lin Yuan why he had played that way.
-林远|Lín_Yuǎn 若有所思|ruòyǒusuǒsī 地|de 想|xiǎng 了|le 想|xiǎng ， 说|shuō ： “ 这|zhè 步|bù 棋|qí 不|bù 是|shì AI 教|jiāo 我|wǒ 的|de 。 是|shì 我|wǒ 八|bā 岁|suì 的|de 时候|shíhou ， 自己|zìjǐ 想|xiǎng 出来|chūlai 的|de 。 ”
-> Lin Yuan thought it over for a moment and said, "The AI didn't teach me this move. I thought of it myself, when I was eight."
+林远|Lín_Yuǎn 若有所思|ruòyǒusuǒsī ， 过|guò 了|le 一会儿|yīhuìr 才|cái 说|shuō ： “ 这|zhè 步|bù 棋|qí 不|bù 是|shì AI 教|jiāo 我|wǒ 的|de 。 是|shì 我|wǒ 八|bā 岁|suì 的|de 时候|shíhou ， 自己|zìjǐ 想|xiǎng 出来|chūlai 的|de 。 ”
+> Lin Yuan was lost in thought for a moment before he said, "The AI didn't teach me this move. I thought of it myself, when I was eight."
 
 @p sound-3
 那天|nàtiān 下午|xiàwǔ ， 活动室|huódòngshì 里|lǐ 很|hěn 安静|ānjìng ， 只|zhǐ 能|néng 听见|tīngjiàn 棋子|qízǐ 落|luò 在|zài 木|mù 棋盘|qípán 上|shàng 的|de 声音|shēngyīn ， 一下|yīxià ， 又|yòu 一下|yīxià 。

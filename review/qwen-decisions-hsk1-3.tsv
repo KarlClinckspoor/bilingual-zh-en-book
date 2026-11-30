@@ -1,0 +1,160 @@
+22-my-family#family-1.2	REJECT	打开手机 (unlock/open the phone) to show photos is normal colloquial usage; 拿出 would be a style change
+22-my-family#who-3.0	REJECT	这是五十年前的爷爷 ("this is Grandpa 50 years ago") is natural spoken Chinese about a photo
+23-chinese-friend#intro.1	REJECT	一个大学 is very common colloquially; 所 is formal and HSK 3
+23-chinese-friend#can-2.2	REJECT	在路上…在车上也… is fine for HSK 1 (on foot / on the bus); not an error
+23-chinese-friend#teachers-2.1	REJECT	he spoke French, so "couldn't understand a word" is a fair rendering of 听不明白
+24-breakfast#sunday-2.0	FIX	EN only: "In front of our building" -> "In front of our home" (家 = home)
+24-breakfast#half-4.1	REJECT	concessive 也 without 就算/即使 is normal in speech ("下次手机有电，我们也一人一半")
+25-counting#hands-2.0	FIX	爷爷的右手做了一个"六" -> 爷爷用右手做了一个"六" (person as subject)
+25-counting#age-1.1	FIX	我的右手做了一个电话 -> 我用右手做了一个电话; EN "With my right hand I made a telephone: six!"
+25-counting#age-2.0	FIX	EN only: "I counted on my hands" -> "I tried to say it with my hands" (matches 我用手说 and the story's "say it with hands" theme)
+25-counting#age-2.1	FIX	左手没有了 / 右手也没有了 -> 左手都用了 / 右手也都用了 (用完 is HSK 2, so 都用了; matches age-2.3 五个人的手都用了)
+25-counting#age-4.2	REJECT	logic is right (facing Grandma, she sees 8 on her left); wording is plain but fine
+26-rain#sunday-2.3	REJECT	太累了，也太高兴了 is fine and emphatic; 又…又… would be a style change
+26-rain#sunday-4.3	REJECT	comma before 是 is an acceptable emphatic pause in a closing line
+27-sick#morning-1.2	REJECT	用手试了试 (felt him with her hand) without object is common colloquially; 摸 is above HSK 1
+27-sick#morning-2.2	FIX	EN only: removed added "it's Zhang Lin's mother" -> "Hello, teacher. Zhang Lin is ill…"
+27-sick#hospital-1.2	FIX	医生是一个女医生 (tautology) -> 给他看病的是一个女医生
+27-sick#hospital-2.2	REJECT	能，看一点儿 is a clipped but natural spoken reply
+27-sick#evening-1.0	REJECT	面条儿 is standard Beijing erhua and used throughout the HSK 1 books; EN acceptable
+27-sick#evening-2.1	REJECT	same as morning-1.2: 用手试了试 is natural
+28-birthday#intro.1	REJECT	这是小雨的生日 after a date line is acceptable (cf. 这是马小山在新学校的第一天)
+28-birthday#home-2.0	UNCLEAR	生日好 is not the standard greeting (生日快乐), but 快乐 is HSK 2 and the story is HSK 1 (100% rule); see qwen-unclear-hsk1-3.md
+28-birthday#home-4.1	REJECT	奶奶笑了："…" is a normal narrative pattern in modern writing
+29-school#first-1.1	REJECT	三个教学楼 is common colloquially; 栋 is HSK 7
+29-school#class-2.3	REJECT	我们什么时候去打球？ works as a friendly proposal right after 你喜欢打球吗？
+29-school#home-2.5	REJECT	早上 = this morning is clear from context; Chinese needs no tense marking
+30-train-to-beijing#intro-2.2	REJECT	接 would be the most natural verb but is HSK 2; 去火车站找您 is acceptable (he would have to find her in the station)
+30-train-to-beijing#ticket-1.2	REJECT	写 for typing into a phone is common in casual speech; 输入 is HSK 3
+30-train-to-beijing#ticket-2.2	REJECT	在本子上都写了 is acceptable; reordering is a style choice
+30-train-to-beijing#train-2.1	REJECT	same as intro-2.2 (接 is HSK 2)
+30-train-to-beijing#train-3.0	REJECT	写上这个地方 is fine colloquially at HSK 1; 输入/地址 are above level
+30-train-to-beijing#train-3.1	REJECT	afterthought 最好 at the end is normal spoken Chinese
+30-train-to-beijing#beijing-1.1	REJECT	在工作 is fine; 在上班 is only a style alternative
+30-train-to-beijing#beijing-1.2	REJECT	开车的人 is a deliberate circumlocution; 司机 is HSK 2
+31-new-year#intro.1	REJECT	在外边工作 (外面工作) is common for "working away from home"
+31-new-year#dinner-1.0	FIX	坐在桌子前边 (11 people "in front of" the table) -> 坐在桌子旁边
+31-new-year#day1-1.2	REJECT	"At each door" is a fair reading of 在门口 after she visits three rooms
+31-new-year#day1-3.0	REJECT	那这是… is normal colloquial
+32-grandmas-phone#phone-1.0	REJECT	奶奶的老手机已经用了十年了 is perfectly natural
+32-grandmas-phone#phone-2.0	REJECT	"her grandson" is inferable from 奶奶 in the next sentences; helpful, not wrong
+32-grandmas-phone#lesson-2.0	REJECT	deliberate circumlocution set up in phone-3.0; 视频 is HSK 5
+32-grandmas-phone#students-2.1	REJECT	手机上有… is common (cf. lesson-2.1 手机上马上出现了儿子的脸)
+33-train-to-xian#intro.4	REJECT	很老的地方 is simple but acceptable at HSK 2; as an ancient capital, "most important place" is defensible
+33-train-to-xian#before-1.1	REJECT	我的票没有座位 (a no-seat ticket) is how people actually say it
+33-train-to-xian#train-1.2	FIX	EN only: "very handsome" -> "very beautiful" (漂亮)
+33-train-to-xian#train-2.1	REJECT	一直在比 is fine colloquially; 比较 is HSK 3
+33-train-to-xian#train-4.0	REJECT	word order acceptable
+33-train-to-xian#h-shop.0	REJECT	还在的面馆 is fine as a heading
+33-train-to-xian#shop-3.1	REJECT	现在我来做 (now I'm the one making/running it) is natural in a noodle shop
+34-dumplings#visit-1.0	REJECT	过年那天 is ambiguous and often means New Year's Eve; making dumplings that afternoon fits Eve
+34-dumplings#clothes-1.1	FIX	用两只手关上它 -> 用两只手合上它 (关上 is for doors; 合上 is HSK-2 by characters)
+34-dumplings#clothes-3.2	FIX	慢一点儿关上 -> 慢一点儿合上 (same as clothes-1.1)
+34-dumplings#coin-1.1	REJECT	放进了饺子 = put the dumplings in (the pot), not "into the dumplings"; the natural 把-version needs 把 (HSK 3)
+34-dumplings#coin-2.3	REJECT	吃到了一个东西 is natural and matches 吃到这个饺子的人
+34-dumplings#coin-3.2	REJECT	这块钱 (this one-yuan coin) is correct colloquial Chinese
+35-chinese-name#intro.1	REJECT	在网上找了一个中文名字 is fine (the website gave him the name)
+35-chinese-name#meaning-1.2	FIX	EN only: "because I'm called ‘Road’!" -> "because I'm called Ma Lu, ‘road’!"
+35-chinese-name#new-2.0	REJECT	一个字一个字地想 (considering character by character) is natural
+36-morning-park#intro.1	FIX	想天天睡觉 ("wants to sleep every day") -> 想天天睡到中午; EN "sleep till noon every day"
+36-morning-park#people-2.2	REJECT	带着自己的鸟 is fine; the next sentence shows the birds in the trees
+36-morning-park#people-4.1	REJECT	topic-chain 动作很慢，可是很认真 is acceptable narration
+36-morning-park#words-2.1	REJECT	EN "heard her and smiled" renders 笑着说 fine; "Young lady" is a fair rendering of 小朋友 to a 14-year-old
+36-morning-park#words-3.4	REJECT	一点儿一点儿没有了 is acceptable; 消失 is HSK 3
+37-two-rivers#h-whose.0	REJECT	谁的河好 is intentional: each child claims "their" river; the ending answers it
+37-two-rivers#yellow-3.0	REJECT	list 吃饭、生活… is loose but acceptable at HSK 2
+37-two-rivers#sea-2.2	UNCLEAR	Qwen's reason is wrong (as 表妹, Xiaolan's mum is Grandpa's daughter), but Xiaolan then should call him 外公/姥爷 (HSK 7); see qwen-unclear-hsk1-3.md
+38-music-upstairs#evening-1.0	REJECT	楼上就有了音乐 is plain but fine; matches him-4.0
+38-music-upstairs#upstairs-1.3	REJECT	音乐很大 for loud music is common colloquially
+38-music-upstairs#upstairs-2.5	REJECT	she imagined a young man partying with friends, so the plural is fine
+38-music-upstairs#him-2.0	REJECT	开晚会 is used consistently in the story; 派对 is above HSK 2
+39-our-cat#mum-2.0	REJECT	给它吃饭 is acceptable child speech; 喂 is known to learners as "hello"
+39-our-cat#where-3.1	REJECT	家里找了，楼下也找了 is natural topic-comment Chinese
+39-our-cat#back-2.1	REJECT	快要睡了 is acceptable here; 睡着 is HSK 4
+40-colours#white-1.1	REJECT	"jacket" is a reasonable concrete rendering of 一件衣服
+40-colours#red-1.2	REJECT	大喜的日子 commonly means a wedding day, and same-1.1 uses it that way
+40-colours#other-1.1	FIX	国家最大的那个人 -> 国家最重要的那个人 (最大的人 can read as "oldest/biggest")
+40-colours#other-2.1	REJECT	the sentence itself defines 绿色的菜; 蔬菜/食品 are above HSK 2
+40-colours#other-2.2	REJECT	中国的颜色 is fine in context
+40-colours#same-1.1	REJECT	deliberate circumlocution for the wedding (结婚/丈夫 above level); he is her boyfriend until that day
+40-colours#same-2.0	REJECT	现在也有一点儿一样了 is acceptable spoken Chinese
+40-colours#same-3.4	REJECT	question-then-answer is a normal narrative device
+41-learning-chinese#intro.1	REJECT	一点儿别的外语 is fine
+41-learning-chinese#sleep-1.3	REJECT	饭馆的女孩子 is natural colloquial; 服务员 is HSK 3
+41-learning-chinese#why-2.1	REJECT	acceptable word order
+41-learning-chinese#why-4.2	REJECT	帮我练"买"和"卖" is clear and natural
+41-learning-chinese#why-5.0	REJECT	我在中国两年了 is common spoken Chinese
+42-fables#rabbit-1.1	REJECT	要…打 is correct: the game was scheduled but never played (Class Three didn't come)
+42-fables#snake-1.1	REJECT	basketball courts in China are often painted green
+42-fables#sheep-3.2	REJECT	羊圈的墙上破了一个口 is natural
+42-fables#frog-6.0	FIX	real continuity slip (Class Three already played on Wednesday): 星期五，二班赢了三班 -> 星期五，二班又赢了一场; EN "On Friday, Class Two won again."
+43-sima-guang#h-sister.0	REJECT	fine as a section heading
+43-sima-guang#sister-2.0	REJECT	repetition of 报纸 is a style point only
+43-sima-guang#jar-1.4	REJECT	acceptable at HSK 3; 挣扎/沉 are above level
+43-sima-guang#jar-2.2	REJECT	打 is acceptable here; 砸 is HSK 7 (the pattern continues in jar-2.3 打破)
+43-sima-guang#pears-1.1	REJECT	Qwen wrong: Kong Rong was 4 around 157 AD, about 1,870 years ago, so 一千八百多年 is correct
+43-sima-guang#pears-2.3	FIX	EN only: "let him go first" contradicted the story (Kong Rong went first) -> "give way to him"
+43-sima-guang#pears-3.5	FIX	EN only: "let the younger ones go first" -> "give way to the younger ones"
+44-white-snake#intro.2	REJECT	一对年轻人 for a young couple is common
+44-white-snake#rain-2.0	REJECT	被雨打得都是水 is colloquial but acceptable; 淋 is HSK 7
+44-white-snake#umbrella-4.3	REJECT	"laughed and gave him a slap" already reads as playful
+44-white-snake#fahai-4.3	REJECT	房子被大水破坏了 is acceptable; 冲毁 is far above level
+44-white-snake#pagoda-2.2	FIX	打过了法海 (ambiguous: "fought") -> 打赢了法海
+45-wrong-parcel#number-2.5	REJECT	出去走走 = leaving her flat; fine
+45-wrong-parcel#young-2.3	REJECT	吃完的外卖 (finished takeaways) is used colloquially
+45-wrong-parcel#young-3.1	REJECT	身体会不好的 is natural speech
+45-wrong-parcel#again-1.3	REJECT	只有…才 is correct and natural; Qwen's 还是…才 is worse
+45-wrong-parcel#again-2.3	REJECT	circumlocution for video call is deliberate; 视频 is HSK 5
+45-wrong-parcel#group-4.0	FIX	写得很对 / 送得很对 -> 写对了 / 送对了
+45-wrong-parcel#group-4.1	REJECT	面 = flour is standard northern usage (and he brings it to make dumplings); 面粉 is HSK 7
+46-shared-bikes#scan-1.3	REJECT	手机上…会告诉她 is common colloquially
+46-shared-bikes#scan-2.3	REJECT	除了上课以外 (besides using it for class) is fine
+46-shared-bikes#mountain-3.3	REJECT	把车拿开 is acceptable for one light bike
+46-shared-bikes#mountain-3.5	REJECT	把这句话记了很久 is acceptable (把 is a focus point)
+46-shared-bikes#plan-2.3	REJECT	把门口画成了一张地图 is understandable and acceptable
+46-shared-bikes#month-4.3	REJECT	干净 = cleared of bikes is fine; month-1.4 uses it the same way
+47-finless-porpoise#intro.1	REJECT	the EN gloss of the 余/鱼 pun helps learners and is not a mistranslation
+47-finless-porpoise#ban-3.3	REJECT	confiscated boats are literally sailed away (开走); no slip
+47-finless-porpoise#guard-2.1	REJECT	"yellow jacket" is a reasonable rendering
+47-finless-porpoise#guard-2.3	REJECT	不听规定 (not obeying the rules) is acceptable colloquially; 遵守 is HSK 5
+47-finless-porpoise#guard-4.0	REJECT	拿了过来 (took them over) works; 打鱼的机器 is a deliberate circumlocution
+47-finless-porpoise#smile-4.1	REJECT	很需要保护 is fine
+47-finless-porpoise#smile-4.2	REJECT	"as long as the fish come back" is a fair paraphrase of 鱼多了
+48-kites#intro.4	REJECT	难过 here means "hard to get through" (日子难过), a valid use
+48-kites#bored-1.2	REJECT	the slow internet was stated in bored-1.1; acceptable
+48-kites#bored-2.6	REJECT	颜色 for paint is colloquial (颜料 is above level) and is used consistently in kites-5.6/5.7
+48-kites#kites-3.3	REJECT	热一热 is fine; 烤 is HSK 7
+48-kites#kites-5.6	REJECT	same as bored-2.6
+48-kites#first-1.5	FIX	重重地打在地上 -> 重重地摔在地上 (摔 HSK 5, glossed "to crash")
+48-kites#first-2.2	REJECT	简直比…好多了 is acceptable (简直 is the focus point; cf. 简直比…还…)
+48-kites#sky-1.1	REJECT	"this time" is a reasonable reading of 又 in context
+48-kites#sky-2.1	FIX	EN only: "the big field" -> "the big square" (广场)
+48-kites#sky-3.5	REJECT	每一个风筝都不容易 (each kite takes effort) is natural ellipsis
+48-kites#sky-4.0	REJECT	简直比我的还好 is a standard 简直比…还… pattern
+49-dinner-guest#gift-2.1	REJECT	一方面想…另一方面又怕… is a common use and the story's focus grammar
+49-dinner-guest#gift-3.2	FIX	logic order: he changed shoes before getting slippers -> 张浩的妈妈笑着给了他一双拖鞋，他马上换了鞋。 (EN reordered to match)
+49-dinner-guest#food-2.1	FIX	EN only: "plate" -> "bowl" (碗); unquoted reported speech in the Chinese is fine
+49-dinner-guest#food-3.2	REJECT	same as gift-2.1
+49-dinner-guest#food-3.5	FIX	EN only: "could hardly stand up" -> "couldn't even stand up" (站都站不起来)
+49-dinner-guest#myhome-1.1	REJECT	试试…习惯 (try out our customs) is fine colloquially
+49-dinner-guest#myhome-1.2	REJECT	朋友家请吃饭 is acceptable colloquial
+49-dinner-guest#myhome-2.4	REJECT	样子很不习惯 is acceptable; 看起来 would be a style change
+49-dinner-guest#myhome-4.1	REJECT	"got to the door" is a harmless English addition
+50-zodiac#intro.3	REJECT	春节晚会 is a common name; 一边吃一边说 is fine
+50-zodiac#shu-2.4	FIX	continuity: she only got angry and red-eyed, never cried -> 就不哭了 -> 就不生气了; EN "stopped being cross"
+50-zodiac#race-4.4	REJECT	the rat can move from the back to the head; this matches the traditional telling
+50-zodiac#race-6.0	REJECT	蛇一直在马的腿上 is acceptable at HSK 3
+50-zodiac#family-2.3	FIX	我给你一个办法 -> 我教你一个办法; EN "I'll show you a trick."
+51-robot-waiter#intro.2	REJECT	给现金 is common in speech
+51-robot-waiter#no-1.1	REJECT	并且 is the story's focus grammar; slightly formal in speech but grammatical
+51-robot-waiter#robot-1.2	REJECT	身上有三层 (three tiers) is clear
+51-robot-waiter#robot-2.0	REJECT	一张小纸 is fine; 卡片 is HSK 7
+51-robot-waiter#robot-2.2	REJECT	same as no-1.1 (focus grammar 并且)
+51-robot-waiter#robot-4.2	REJECT	same as no-1.1 (focus grammar 并且)
+51-robot-waiter#soup-3.1	REJECT	the robot has no hands; the bowl falls off its body (tray tiers), so 身上 is right
+51-robot-waiter#soup-5.3	REJECT	一只手拿两个 naturally means two per hand
+51-robot-waiter#soup-5.4	FIX	汤…没有倒出来 (pour) -> 没有洒出来 (spill; 洒 HSK 5, glossed)
+51-robot-waiter#h-next.0	REJECT	the section's main event is the next Saturday; heading fine
+51-robot-waiter#next-1.1	REJECT	一定不要他们的钱 is natural colloquial
+51-robot-waiter#next-2.1	REJECT	把汤送到地上 is Grandpa's deliberate joke ("served the soup onto the floor")
+51-robot-waiter#next-3.1	REJECT	same joke as next-2.1

@@ -22,7 +22,7 @@
 > The earliest systematic Chinese writing we can see today is the oracle-bone script of the Shang dynasty, more than three thousand years ago.
 甲骨文|jiǎgǔwén 是|shì 刻|kè|to_carve 在|zài 龟甲|guījiǎ|tortoise_shell 和|hé 牛|niú 骨头|gǔtou 上|shàng 的|de 文字|wénzì 。
 > It was carved on tortoise shells (龟甲) and ox bones; hence the name 甲骨文, “shell-and-bone writing”.
-当时|dāngshí 的|de 国王|guówáng|king 做|zuò 很多|hěnduō 事情|shìqing 以前|yǐqián ， 都|dōu 要|yào 问|wèn 一|yī 问|wèn 祖先|zǔxiān|ancestors 和|hé 神|shén|gods 的|de 意见|yìjiàn ： 明天|míngtiān 会|huì 不|bù 会|huì 下雨|xiàyǔ ？ 这|zhè 次|cì 打仗|dǎzhàng|to_go_to_war 能|néng 不|bù 能|néng 赢|yíng ？ 今年|jīnnián 的|de 粮食|liángshi|grain,_harvest 会|huì 不|bù 会|huì 好|hǎo ？
+当时|dāngshí 的|de 国王|guówáng|king 做|zuò 很多|hěnduō 事情|shìqing 以前|yǐqián ， 都|dōu 要|yào 问|wèn 一|yī 问|wèn 祖先|zǔxiān|ancestors 和|hé 神|shén|gods 的|de 意见|yìjiàn ： 明天|míngtiān 会|huì 不|bù 会|huì 下雨|xiàyǔ ？ 这|zhè 次|cì 打仗|dǎzhàng|to_go_to_war 能|néng 不|bù 能|néng 赢|yíng ？ 今年|jīnnián 的|de 粮食|liángshi|grain 会|huì 不|bù 会|huì 丰收|fēngshōu|to_have_a_good_harvest ？
 > Before doing many things, the kings of that time would ask their ancestors and the gods for advice: Will it rain tomorrow? Will this war be won? Will this year's harvest be good?
 人们|rénmen 在|zài 骨头|gǔtou 上|shàng 用|yòng 火|huǒ 烧|shāo ， 根据|gēnjù 出现|chūxiàn 的|de 裂纹|lièwén|crack 来|lái 判断|pànduàn 好|hǎo 坏|huài ， 再|zài 把|bǎ 问题|wèntí 和|hé 结果|jiéguǒ 刻|kè 在|zài 骨头|gǔtou 上|shàng 。
 > People applied fire to the bones, judged good or bad fortune from the cracks that appeared, and then carved the question and the result onto the bone.
@@ -96,8 +96,8 @@
 @p xs-2
 举|jǔ 个|gè 例子|lìzi ： “ 妈|mā ” 字|zì 左边|zuǒbian 是|shì “ 女|nǚ ” ， 告诉|gàosu 我们|wǒmen 这|zhè 个|gè 字|zì 和|hé 女性|nǚxìng|woman,_female 有关|yǒuguān|to_be_related_to ； 右边|yòubian 是|shì “ 马|mǎ ” ， 告诉|gàosu 我们|wǒmen 它|tā 的|de 读音|dúyīn 和|hé “ 马|mǎ ” 差不多|chàbuduō 。
 > Take an example: the left side of 妈 (“mum”) is 女 (“woman”), telling us that the character has to do with women; the right side is 马 (“horse”), telling us that it sounds much like 马.
-所以|suǒyǐ ， “ 妈|mā ” 不是|bùshì “ 女|nǚ 的|de 马|mǎ ” ， 而是|érshì “ 读音|dúyīn 像|xiàng ‘ 马|mǎ ’ 的|de 女性|nǚxìng ” 。
-> So 妈 is not a “female horse”, but “a woman whose word sounds like 马”.
+所以|suǒyǐ ， “ 妈|mā ” 不是|bùshì “ 女|nǚ 的|de 马|mǎ ” ， 而是|érshì “ 和|hé 女性|nǚxìng 有关|yǒuguān 、 读音|dúyīn 像|xiàng ‘ 马|mǎ ’ 的|de 字|zì ” 。
+> So 妈 is not a “female horse”, but “a character to do with women that sounds like 马”.
 同样|tóngyàng ， “ 河|hé ” 的|de 左边|zuǒbian 是|shì 三点水|sāndiǎnshuǐ|“three-dot_water”_radical_氵|J ， 表示|biǎoshì 和|hé 水|shuǐ 有关|yǒuguān ； 右边|yòubian 的|de “ 可|kě|(phonetic_component_here) ” 原来|yuánlái 表示|biǎoshì 读音|dúyīn 。
 > Likewise, the left side of 河 (“river”) is the three-dot water radical, showing that it has to do with water; the 可 on the right originally showed the pronunciation.
 
@@ -234,7 +234,7 @@
 > But typing in pinyin has also brought a new problem: many people can recognize characters but have forgotten how to write them.
 拿|ná 起|qǐ 笔|bǐ 来|lái ， 一|yī 个|gè 很|hěn 熟悉|shúxī|familiar 的|de 字|zì 怎么|zěnme 也|yě 想|xiǎng 不|bù 起来|qǐlai ， 这|zhè 种|zhǒng 现象|xiànxiàng|phenomenon 叫做|jiàozuò “ 提笔忘字|tíbǐ_wàngzì|to_pick_up_a_pen_and_forget_the_character|I ” 。
 > They pick up a pen and simply cannot recall a very familiar character; this is known as “picking up the pen and forgetting the character”.
-所以|suǒyǐ ， 现在|xiànzài 有|yǒu 不少|bùshǎo 人|rén 又|yòu 开始|kāishǐ 用|yòng 手|shǒu 写|xiě 日记|rìjì 、 练习|liànxí 书法|shūfǎ ， 让|ràng 自己|zìjǐ 不|bù 忘|wàng 了|le 怎么|zěnme 写|xiě 字|zì 。
+所以|suǒyǐ ， 现在|xiànzài 有|yǒu 不少|bùshǎo 人|rén 又|yòu 开始|kāishǐ 用|yòng 手|shǒu 写|xiě 日记|rìjì 、 练习|liànxí 书法|shūfǎ ， 让|ràng 自己|zìjǐ 不|bù 会|huì 忘|wàng 了|le 怎么|zěnme 写|xiě 字|zì 。
 > So quite a few people have started keeping handwritten diaries or practising calligraphy again, so as not to forget how to write.
 
 @h2 h-end

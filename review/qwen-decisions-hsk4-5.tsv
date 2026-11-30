@@ -1,0 +1,158 @@
+01-tea#h-history.0	REJECT	Heading; "A Short History" is a natural English title and doesn't mislead.
+01-tea#kinds-1.3	FIX	跟空气发生变化 -> 跟空气发生反应 (react with the air); EN already says "react".
+01-tea#kinds-6.1	REJECT	摘下来以后只是放着 is plain, correct and level-appropriate.
+01-tea#brew-3.1	REJECT	茶叶打开 is common colloquial usage; the rinse does start the leaves opening. No contradiction.
+01-tea#brew-4.2	REJECT	心情 vs 心态 is a style preference; sentence is understandable and natural enough.
+01-tea#road-1.1	REJECT	"(某路)从…出发，一直通到…" is standard in descriptions of the Tea Horse Road.
+01-tea#road-3.1	UNCLEAR	用马或者自己的背 pairs an animal with a body part; probably acceptable, but a native should judge (see md).
+01-tea#end.1	REJECT	最常见的东西 is fine; EN "familiar" is an acceptable free rendering.
+02-regional-food#ns-3.2	REJECT	交通方便 (easy travel/transport) is exactly the usual explanation; fine.
+02-regional-food#yue-3.1	REJECT	食材丰富 is a very common collocation.
+02-regional-food#ss-3.1	REJECT	Example placement is acceptable; examples clearly illustrate 东北菜.
+02-regional-food#st-3.3	REJECT	EN "the bowl" is accurate context (the bread is torn into a bowl) and harmless.
+03-chinese-characters#origin-1.1	REJECT	EN adds a deliberate learner aid explaining the name 甲骨文.
+03-chinese-characters#origin-1.2	FIX	粮食会不会好 -> 粮食会不会丰收 (粮食丰收 is the standard collocation); 丰收 glossed.
+03-chinese-characters#xs-2.1	FIX	"读音像马的女性" was illogical (a woman has no reading) -> "和女性有关、读音像‘马’的字"; EN updated.
+03-chinese-characters#rad-1.2	REJECT	纸字典 is common everyday usage (纸质 is more formal).
+03-chinese-characters#rad-1.3	REJECT	Correct: Unicode's main CJK block is ordered by the 214 Kangxi radicals, then stroke count. Qwen's "209" is wrong.
+03-chinese-characters#type-3.2	FIX	让自己不忘了 -> 让自己不会忘了 (bare 不 + 忘了 is off).
+04-a-day-in-the-city#morning-4.2	REJECT	申请收款码 is the real term (WeChat/Alipay "apply for a payment code"); 张 fits a printed code.
+04-a-day-in-the-city#evening-1.4	REJECT	对…有一些要求 is fine; 规定 is only a style alternative.
+04-a-day-in-the-city#end.2	REJECT	EN is a free but faithful rendering.
+05-great-wall#build-2.1	FIX	用大石头修墙的下面 (odd V+location object) -> 人们修墙的时候，下面用大石头，上面再用砖。
+05-great-wall#build-4.5	REJECT	烟和火的数量 is understandable and fine at this level.
+05-great-wall#meng-2.0	FIX	EN "worked himself to death" -> "died of exhaustion" (he was a forced labourer).
+06-names-and-family#xing-2.1	REJECT	"每个姓都有差不多一亿人" is common, natural phrasing.
+06-names-and-family#ming-2.0	REJECT	Subjectless 希望 clause is normal Chinese topic chaining.
+06-names-and-family#ming-4.3	REJECT	Topic chain is clear in context (the generation names are a poem).
+06-names-and-family#marry-1.3	REJECT	EN "still" = despite keeping her surname; correct.
+06-names-and-family#fam-2.3	REJECT	外家 is an existing term for the maternal family; "historical reason" is fine.
+06-names-and-family#str-1.2	REJECT	Bare 姐 is very common as a service-staff address term.
+06-names-and-family#din-3.1	FIX	准确地叫出每个人 -> 叫对每个人 (matches 叫错 earlier in the paragraph).
+07-solar-terms#intro.3	REJECT	和…有很多关系 is plain and acceptable.
+07-solar-terms#what-2.1	REJECT	Dates are right for modern years; 总是…左右 is a harmless hedge.
+07-solar-terms#jingzhe.1	FIX	Reordered so 蛰 refers to the hibernating, not the animals: “蛰”指的是小动物和虫子冬天藏在地下睡觉。 EN updated.
+07-solar-terms#qingming.1	REJECT	清爽明亮 is a reasonable explanation of 清明 at this level.
+07-solar-terms#dongzhi.2	REJECT	Bare time word 冬至 after subject is normal.
+07-solar-terms#today-2.1	REJECT	Fine as written; the meaning is clear.
+07-solar-terms#today-3.2	UNCLEAR	温暖的食物 vs 温热的/暖身的食物 for "warming food"; see md.
+08-3d-printing#fdm-3.1	REJECT	用的时间多 is normal colloquial Chinese.
+08-3d-printing#pros-1.3	FIX	EN "needed only once or twice" -> "of which only one or two are needed" (一两个 counts parts).
+08-3d-printing#end.1	REJECT	让距离变得更短 is fine; 缩短 is only more formal.
+09-four-great-inventions#paper-2.0	REJECT	粗 = coarse (cf. 粗纸, 粗布); fine.
+09-four-great-inventions#compass-2.3	REJECT	把针放在水上漂着 is natural.
+09-four-great-inventions#gp-3.2	REJECT	通过蒙古人的战争 is fine at this level.
+09-four-great-inventions#gp-3.3	REJECT	战争的样子 is simple but acceptable.
+09-four-great-inventions#end-2.2	REJECT	学习一项技术 / 学习它 is normal.
+10-three-kingdoms#intro-2.1	FIX	Removed 大约 (大约…多 is a textbook redundancy); EN "About" -> "More than".
+10-three-kingdoms#luan-3.0	FIX	力量 -> 势力 (power base); 势力 (HSK 5) glossed.
+10-three-kingdoms#taoyuan-3.4	FIX	EN "storytellers" -> "novelists" to match 小说家.
+10-three-kingdoms#sangu-2.2	FIX	孙权也很稳定 -> 孙权地位也很稳定 (a person isn't 稳定; his position is).
+10-three-kingdoms#chibi-2.5	REJECT	烧成了一片火海 is a set expression; fine.
+10-three-kingdoms#kongcheng-3.3	REJECT	EN is a fair rendering.
+11-qin-shi-huang#rise-3.2	REJECT	只有…左右 is common; the hedge reflects age-reckoning uncertainty.
+11-qin-shi-huang#rise-4.0	REJECT	表现 vs 体现 is a style preference.
+11-qin-shi-huang#unify-2.6	REJECT	行走 is acceptable for horse-drawn carts.
+11-qin-shi-huang#unify-4.3	REJECT	Omitted object (the post) is normal; meaning is clear.
+11-qin-shi-huang#h-law.0	FIX	EN heading now covers both halves of 焚书坑儒: "Harsh Laws, Burned Books and Buried Scholars".
+11-qin-shi-huang#law-1.4	REJECT	沉重的税和劳动 is understandable; 赋税/劳役 are above level.
+11-qin-shi-huang#elixir-2.0	REJECT	"magician" is the standard English rendering for Xu Fu; 方士 is glossed via the N gloss.
+11-qin-shi-huang#elixir-3.2	REJECT	被…害了 is correct; 害死 would overstate a "may have" claim.
+11-qin-shi-huang#tomb-2.2	REJECT	陶俑 commonly covers the horses too (兵马俑).
+11-qin-shi-huang#fall-3.2	FIX	Subject slip (他的统治…还烧了书) -> 还因为他烧了书, matching the EN "and because he burned books".
+12-watch-repairer#corner-1.3	REJECT	小灯 is fine.
+12-watch-repairer#corner-2.2	REJECT	戴上放大镜 is the usual phrase for a watchmaker's eye loupe.
+12-watch-repairer#corner-3.0	REJECT	读…的研究生 is normal.
+12-watch-repairer#watch-2.0	FIX	EN "his lunch" -> "something to eat" (it's afternoon).
+12-watch-repairer#watch-5.0	FIX	听得很奇怪 -> 听着，觉得很奇怪。
+12-watch-repairer#watch-6.3	REJECT	竟然 (narrator's surprise that an old woman cries like a child) is fine; EN matches.
+12-watch-repairer#hands-3.3	UNCLEAR	调时间 vs 调快慢/校准 for regulating a watch's rate; see md.
+12-watch-repairer#viral-4.0	REJECT	有点儿不知道该怎么办 is natural.
+12-watch-repairer#yard-2.4	REJECT	不是大，而是安静 (adjectives in 不是…而是) is natural.
+12-watch-repairer#yard-4.2	REJECT	EN "You" matches what she actually said to him earlier (paragraph intro).
+13-zheng-he#youth-2.0	REJECT	他家本来是商人 is very common phrasing.
+13-zheng-he#ships-1.3	REJECT	船帆打开 is acceptable; style.
+13-zheng-he#ships-3.2	REJECT	由于…因此…以便 are this story's target grammar; sentence is fine.
+13-zheng-he#ports-1.1	FIX	交换货 -> 交换货物 (2+1 verb-object sounds wrong); 货物 glossed.
+13-zheng-he#ports-2.1	REJECT	Historically accurate: Ma Huan says the Calicut king sent his chiefs and the local merchants (哲地) to negotiate. Qwen's objection is wrong.
+13-zheng-he#ports-2.2	REJECT	Fine; also matches Ma Huan's account (counting with fingers and toes, no abacus).
+13-zheng-he#ports-5.1	REJECT	这里在…入口 is acceptable; 位于 is only more formal.
+13-zheng-he#end-2.3	REJECT	由于…因此 is a standard pair and a review grammar point of this story.
+14-back-to-the-village#quit-3.5	REJECT	交上辞职信 is fine.
+14-back-to-the-village#stream-5.1	REJECT	看着…看了很久 is natural.
+14-back-to-the-village#stream-5.2	FIX	背着手机和支架 -> 带着手机和支架; EN dropped "on her back".
+14-back-to-the-village#storm-1.3	REJECT	Personified 叶子…错过 is acceptable in her father's speech.
+14-back-to-the-village#storm-2.4	REJECT	即使…也 can concede a real fact; it is this story's target grammar.
+14-back-to-the-village#storm-3.1	REJECT	一块茶园的土…冲走了一大片 is clear.
+14-back-to-the-village#truth-1.2	REJECT	Loose but natural; reader understands the washed-out soil.
+14-back-to-the-village#father-3.1	REJECT	岩茶摘下来 is normal metonymy; process steps are right.
+14-back-to-the-village#father-5.4	REJECT	修 also means build (修路); 把网络修好 is fine colloquially.
+15-sai-weng#job-1.1	REJECT	EN is a fair rendering (number of trips is unspecified).
+15-sai-weng#lost-1.1	REJECT	很懂得看事情 is understandable; 有眼光 is a style alternative.
+15-sai-weng#lost-1.2	FIX	马…可以种地 -> 可以帮人种地 (horses help people farm).
+15-sai-weng#lost-3.4	REJECT	故意这么说 is clear in context.
+15-sai-weng#lost-4.1	REJECT	我觉得…未必不 is fine; 未必 is target grammar.
+15-sai-weng#return-2.3	FIX	Chinese is right (one more horse in total); EN "ended up with a better one" was misleading -> "instead you've gained an extra fine one".
+15-sai-weng#return-2.4	REJECT	脸上并没有高兴的样子 is natural.
+15-sai-weng#later-2.2	REJECT	腿(脚)不方便 is the standard euphemism for a disability.
+15-sai-weng#later-2.5	FIX	互相变化 -> 互相转化 (the set phrase for 福祸 turning into each other); 转化 is HSK 5.
+15-sai-weng#later-2.7	REJECT	眼前/很远的地方 is a deliberate space-for-time metaphor; fine.
+15-sai-weng#later-6.1	REJECT	那家公司的别的部门 is fine.
+15-sai-weng#fortune-1.3	FIX	EN "I really don't know what we'd have done" -> "we really wouldn't have known what to do" (我们).
+16-face-changing#teahouse-2.1	REJECT	快得连眼睛都看不清楚 is fine.
+16-face-changing#teahouse-4.4	REJECT	三分钟热度 is glossed "short-lived enthusiasm"; literal EN is a nice match.
+16-face-changing#refuse-3.2	REJECT	随便告诉别人 = told people freely; EN is fair.
+16-face-changing#secret-1.2	REJECT	把颜色抹在脸上 is fine.
+16-face-changing#accident-3.1	REJECT	Context: he has spent one month learning to use the masks; phrasing works.
+16-face-changing#accident-3.2	REJECT	今天 covers an evening show; "Tonight" is correct.
+16-face-changing#firstface-1.0	FIX	台下的灯光 (audience lights) -> 台上的灯光 (stage lights dazzling him).
+16-face-changing#firstface-2.0	REJECT	他的手拉了一下 is clear from the previous paragraph (pulling the mask down).
+16-face-changing#firstface-7.2	REJECT	EN "If…" is idiomatic English for this structure.
+16-face-changing#firstface-8.2	REJECT	交给 is right: the master has just handed him a mask; there is no 教 wordplay.
+17-gaokao#september-4.0	REJECT	看书和电视节目 under one 看 is normal.
+17-gaokao#countdown-2.2	REJECT	在桌子上睡觉 is normal everyday usage.
+17-gaokao#plan-1.3	REJECT	List shorthand on a note; fine.
+17-gaokao#june-3.1	REJECT	"for luck" is helpful cultural context, not a mistranslation.
+17-gaokao#june-4.1	REJECT	一看…就看到 is plain; 一…就 is target grammar.
+17-gaokao#june-5.3	FIX	EN "put down her pen" -> "stopped writing" (停下笔).
+17-gaokao#june-5.5	REJECT	太阳很大 is idiomatic.
+17-gaokao#h-choice.0	REJECT	"application" is acceptable; 志愿 is glossed.
+17-gaokao#choice-1.1	FIX	EN "just over 610" -> "over 610" (六百一十多 = 610-619).
+17-gaokao#choice-1.2	FIX	EN "rang her father" (sounded like the mother's father) -> "rang Dad".
+18-pandas#costume-1.1	REJECT	Fine as written.
+18-pandas#fear-1.1	FIX	小熊猫 reads as "red panda" -> 熊猫宝宝 (panda cubs).
+18-pandas#fear-5.2	FIX	小熊猫 -> 生下的熊猫宝宝 (inbred cubs get weaker); EN "the cubs they give birth to".
+18-pandas#signal-1.1	FIX	两千多米高的森林 (a 2000 m tall forest) -> 海拔两千多米的森林; 海拔 glossed.
+18-pandas#snow-3.1	REJECT	Plural "tents" is fine for a team.
+18-pandas#spring-4.1	FIX	生下小熊猫 -> 生下熊猫宝宝 (red-panda ambiguity); 因而 kept (target grammar).
+19-silk-road#market-4.5	REJECT	不顾 is this story's target grammar; 不顾…担心 is acceptable.
+19-silk-road#depart-3.4	REJECT	脚走破了 / 晒破了皮 are colloquially fine.
+19-silk-road#depart-4.2	REJECT	List of cost items is clear.
+19-silk-road#dunhuang-1.2	FIX	EN "people of other peoples" -> "people of other ethnic groups".
+19-silk-road#dunhuang-2.2	REJECT	以往 is target grammar; sentence is fine.
+19-silk-road#storm-1.4	REJECT	凭 is review grammar; 凭…的消息 is acceptable.
+19-silk-road#storm-3.0	REJECT	Acceptable.
+19-silk-road#camel-2.0	REJECT	要是在以往 is acceptable; 以往 is target grammar.
+19-silk-road#camel-4.1	REJECT	脚走破了 is common.
+19-silk-road#return-3.3	REJECT	又老又走不快 is fine.
+19-silk-road#return-4.2	UNCLEAR	买不起 (deliberate, target grammar V不起, links to 最贵) vs 买不到; see md.
+20-medicine-chest#chest-2.5	REJECT	Acceptable spoken style.
+20-medicine-chest#tea-2.1	REJECT	这是 + cause is natural speech.
+20-medicine-chest#tea-3.0	REJECT	"awkward" is an acceptable rendering of 为难 here.
+20-medicine-chest#call-1.0	REJECT	Flashback with 白天 is normal; EN uses pluperfect.
+20-medicine-chest#call-2.1	REJECT	听下去 = keep listening; fine.
+20-medicine-chest#hospital-3.2	REJECT	扶外婆喝水 is natural.
+20-medicine-chest#hospital-5.0	REJECT	和妈妈打电话 is common, accepted usage.
+20-medicine-chest#hospital-5.4	REJECT	等妈妈说下去 is fine.
+20-medicine-chest#hospital-5.5	REJECT	是什么汤 is fine in speech.
+20-medicine-chest#soup-4.1	REJECT	看火 is a real everyday term.
+21-moon#tv-1.5	REJECT	在桌子上睡着 is normal.
+21-moon#legend-4.0	REJECT	Acceptable; style.
+21-moon#far-2.4	REJECT	Fine; astronomy correct.
+21-moon#ten-1.3	REJECT	Fine.
+21-moon#ten-3.1	REJECT	EN is a fair rendering.
+21-moon#dad-1.3	REJECT	星星 is the daughter's name (Xingxing) throughout; the pun is intended.
+21-moon#dad-4.1	REJECT	Astronomy is right: an evening thin crescent means the far side is mostly sunlit. Qwen is wrong.
+07-solar-terms#xiaoman.1	REJECT	Acceptable at this level.
+07-solar-terms#liqiu.3	REJECT	把夏天瘦掉的补回来 is natural spoken Chinese (cf. 贴秋膘).
+07-solar-terms#qiufen.3	REJECT	Fine as written.

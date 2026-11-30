@@ -1,0 +1,137 @@
+52-su-dongpo#intro.3	FIX	EN: "four hard years" -> "more than four hard years" (ZH says 四年多; he was in Huangzhou 1080-1084)
+52-su-dongpo#slope-1.2	REJECT	一片旧兵营 is normal (片 for an area of buildings/land); "it had once been an army camp" is fine
+52-su-dongpo#slope-4.1	REJECT	绿得特别快 (greened up very fast) is acceptable description of sprouting wheat; style only
+52-su-dongpo#rain-1.0	FIX	EN: "some cold greens" -> "a few cold leftovers" (冷菜 = cold food/dishes, not vegetables)
+52-su-dongpo#rain-1.3	FIX	ZH: 他写下这两首诗的字 -> 他写这两首诗的那张纸 (old wording could parse as a clause); EN "The scroll" -> "The sheet"
+52-su-dongpo#rain-4.0	REJECT	酒醒了 (to sober up) is a standard collocation and echoes the poem's preface 料峭春风吹酒醒
+52-su-dongpo#rain-4.2	REJECT	竹子 can mean a bamboo pole and matches the earlier 拿着一根细竹子; paraphrase is fine for learners
+52-su-dongpo#leave-4.0	REJECT	当过很大的官 is natural (cf. 当过的大官 later in the same paragraph); 担任官职 is only more formal
+52-su-dongpo#leave-5.2	REJECT	"What for?" matches rain-3.4 where the same line is first said; consistent, and clear in context
+53-dunhuang#train-1.3	REJECT	报名参加……的招聘 is a common, natural phrase for applying to a recruitment drive
+53-dunhuang#train-5.5	FIX	ZH: added 按两米高 (the well-known 25 km figure assumes a 2 m high band); EN: "in a band two metres high"
+53-dunhuang#wall-1.2	REJECT	"wounded all over" keeps the deliberate metaphor (伤/伤口 used throughout); style only
+53-dunhuang#wall-4.0	REJECT	第二个星期，第二个月 is a literary list of time points; fine
+53-dunhuang#ma-2.1	REJECT	起甲 is used as a noun for a flaking area in conservation jargon; 一块起甲 is fine in this context
+53-dunhuang#ma-2.5	REJECT	打 is the general verb for injecting with a syringe (打针); 多打的胶 is natural speech here
+53-dunhuang#ma-4.1	REJECT	看不出来我们来过 is natural; dropping 来 is only a style variant
+53-dunhuang#apsara-2.3	REJECT	In the restorer's speech 起甲 names the flaking paint itself; natural jargon
+53-dunhuang#apsara-3.1	REJECT	处理空鼓 is standard jargon (also in building trades)
+53-dunhuang#apsara-3.2	REJECT	特别 can mean "specially"; 一种特别调的泥浆 is understandable and acceptable
+53-dunhuang#apsara-3.3	REJECT	林秋负责起甲 parallels 马老师先处理空鼓; natural jargon
+53-dunhuang#apsara-5.1	REJECT	No slip: apsara-1 says she holds the flower plate in her hand, so plate and ribbon are right by her hand
+53-dunhuang#apsara-6.3	FIX	ZH: 她们 -> 他们 (Lin Qiu and the male Teacher Ma)
+53-dunhuang#camera-2.1	REJECT	Modifier stack is normal written Chinese; fact (about 30 caves online from 2016) is right
+53-dunhuang#camera-4.2	FIX	ZH: 那她们每天跪在洞里修的那一点一点 -> 那他们每天跪在洞里一点一点地修 (odd nominalised 一点一点; also wrong 她们); EN adjusted
+53-dunhuang#stay-1.4	REJECT	尽管……可是 is grammatical and is a review point of this story
+53-dunhuang#stay-2.1	FIX	Punctuation: 几支针管，几把小刀，和 -> 几支针管、几把小刀和 (standard list punctuation)
+53-dunhuang#stay-3.3	REJECT	一面山崖 is used for a cliff face (story already says 一面长长的山崖); literary 每一面都在变老 is fine
+54-saihanba#intro-2.0	FIX	ZH: 在这片绿色下面 -> 在这片绿色里 (the trees are the green, not under it); EN "beneath this green" -> "in all this green"
+54-saihanba#wind-2.1	REJECT	森林、河和草原 is fine; 河流 is only more formal
+54-saihanba#wind-3.2	REJECT	EN "truck" is a valid rendering of 汽车 and is consistent with wind-3.4 ("door of the truck")
+54-saihanba#dead-2.4	REJECT	时而 is the story's focus word and is correct here ("at times")
+54-saihanba#mati-1.4	REJECT	养 is used for plants (养花, 养树苗); 养出 is natural
+54-saihanba#mati-4.0	REJECT	Larch needles are leaves; 长出新的绿叶 is normal lay usage, EN "needles" is accurate
+54-saihanba#tower-2.1	FIX	EN: "one of the highest hilltops" -> "a high hilltop" (ZH 很高的一个山头)
+54-saihanba#tower-3.1	REJECT	吃的水 (water for drinking/cooking) is common colloquial usage
+54-saihanba#diary-1.0	REJECT	读完了……大学的硕士 is very common colloquial usage
+54-saihanba#diary-5.2	REJECT	凭 (relying on) is a review point of this story and correct; 靠 is only more colloquial
+54-saihanba#drone-1.0	REJECT	EN introduces "the mechanised forest farm" earlier; "the farm" is a natural short form
+54-saihanba#drone-3.0	REJECT	Same: "the farm" is the short form of "forest farm" already introduced
+54-saihanba#drone-3.5	REJECT	Same: "the farm" is the short form of "forest farm" already introduced
+54-saihanba#forest-2.1	REJECT	扶着某人的手 is natural Chinese
+54-saihanba#forest-2.3	FIX	EN: "Her father" -> "Zhao Yu's father" (previous "she" is Grandmother, so "her" was ambiguous)
+55-go-club#lane-1.2	REJECT	照片，都是……孩子 is normal colloquial ellipsis
+55-go-club#lane-3.1	FIX	ZH: 直线 -> 竖线|shùxiàn (横线/竖线 is the standard pair; 直线 means "straight line")
+55-go-club#y2016-2.6	REJECT	Double 才 (才发现……才是) is natural emphatic Chinese
+55-go-club#students-1.4	REJECT	Punctuation preference only
+55-go-club#students-5.2	FIX	ZH: 连半年的房租也交不起 -> 连半年的房租也不够交 (subject is 收入, so "can't afford" was off); kept 就是说 (focus word)
+55-go-club#return-2.0	REJECT	The club has two rooms (lane-1), so "empty rooms" is right
+55-go-club#return-3.1	REJECT	"sit alone in this empty room" conveys 守着 well enough; style only
+55-go-club#return-5.1	REJECT	"a bowl of black stones" for 一盒黑子 is fine (Go stones are kept in bowls)
+55-go-club#game-3.1	REJECT	地 (territory) is normal Go talk (实地, 围地)
+55-go-club#game-4.4	REJECT	EN and ZH say the same thing
+55-go-club#game-5.2	UNCLEAR	数完棋子 (counting stones, Chinese rules) vs result in 目; see qwen-unclear-hsk6.md
+55-go-club#h-notebook.0	REJECT	There are a dozen notebooks (notebook-1), so the plural EN heading is right
+55-go-club#notebook-2.1	REJECT	第三十多步 is common colloquial usage
+55-go-club#notebook-3.2	REJECT	The game takes place one October evening (return-1), so "tonight's" is right
+55-go-club#notebook-4.2	REJECT	用不着遗憾 is fine
+55-go-club#sound-1.1	REJECT	Repeated 遗憾 is a deliberate contrast
+55-go-club#sound-2.4	FIX	ZH: 若有所思地想了想，说 -> 若有所思，过了一会儿才说 (redundant); EN adjusted
+55-go-club#sound-3.5	REJECT	Literary transfer (the sound you put down yourself) is intended and works
+56-delivery-rider#intro.1	REJECT	Literary parallel list; fine
+56-delivery-rider#first-1.4	REJECT	一个小小的数字……往下减 is fine
+56-delivery-rider#first-4.4	REJECT	不过……罢了 is a standard pattern and a focus point of this story
+56-delivery-rider#rain-2.3	REJECT	三份盒饭 and 一动就洒出来 are natural
+56-delivery-rider#red-3.4	FIX	ZH: 一拐一拐地 (limping, for walking) -> 歪歪扭扭|wāiwāiniǔniǔ|wobbling,_unsteadily 地 (he rides off)
+56-delivery-rider#red-4.3	FIX	ZH: 一个死的时间 -> 一个“死”的时间 (quotes mark the colloquial sense "fixed"); EN already right
+56-delivery-rider#review-5.4	REJECT	老人 for an elderly parent is normal and respectful in narration (免得老人担心)
+56-delivery-rider#twelfth-1.1	REJECT	"stopped short" is an acceptable rendering of 心里一动
+56-delivery-rider#twelfth-6.2	REJECT	晚上的单 is natural
+56-delivery-rider#night-3.4	FIX	EN: "called him by his name" -> "called him by his surname" (叫出他的姓, i.e. 周师傅)
+56-delivery-rider#night-5.1	REJECT	The room holds four men (morning-1), so "the other two" excludes Zhou Hai and Old Ma; no slip
+57-dialect#intro.2	REJECT	拐着往上走 is a vivid, acceptable description
+57-dialect#understand-5.1	REJECT	上课的是周老师 is natural
+57-dialect#understand-5.3	REJECT	越老越好 in speech is naturally read as "the older the better" (speaker/speech); fine
+57-dialect#recorder-2.2	REJECT	Zhou is a university professor (understand-5.1 女教授), so "Professor Zhou" is right
+57-dialect#recorder-4.0	REJECT	Same: "Professor Zhou" is right
+57-dialect#recorder-4.6	REJECT	Same: "Professor Zhou" is right
+57-dialect#recorder-5.2	FIX	ZH: 一句话也没有打断他 -> 一次也没有打断他
+57-dialect#recorder-5.3	REJECT	ZH is fine; "nothing like as forgetful as" is correct (British) English
+57-dialect#rhyme-2.3	REJECT	睡觉的时候 is fine
+57-dialect#rhyme-3.5	REJECT	在陈家人的嘴里 is acceptable, a little literary
+57-dialect#rhyme-6.3	FIX	ZH: 这首歌……一点一点地少了 -> 一点一点地被人忘了 (a song doesn't "become less"); EN "fading away" -> "being forgotten"
+57-dialect#words-1.0	FIX	EN: "every weekend afternoon" -> "an afternoon every weekend"
+57-dialect#first-1.1	REJECT	讲很多道理 (talk about big ideas) is natural
+57-dialect#first-3.5	REJECT	读成 (to pronounce as) is standard
+57-dialect#first-4.0	REJECT	笑得眼睛弯成了一条线 is a set expression; EN "two thin lines" is a fine rendering
+58-artemisinin#intro.1	REJECT	Qwen miscounted: 青蒿一握(4)以水二升渍(5)绞取汁(3)尽服之(3) = 15 characters
+58-artemisinin#intro.4	REJECT	Same: 15 is correct
+58-artemisinin#news-2.4	REJECT	今年 inside reported news is fine; Tu (born Dec 1930) was 84 in Oct 2015
+58-artemisinin#malaria-2.3	FIX	ZH: 像一张纸一样躺在床上 -> 软软|ruǎnruǎn|limp,_weak 地躺在床上 (paper is not a Chinese image for limpness); EN adjusted
+58-artemisinin#523-4.0	REJECT	正被派到外地 is understandable; EN "another province" is correct historically
+58-artemisinin#recipes-1.5	REJECT	Topic-comment structure is normal Chinese
+58-artemisinin#recipes-2.1	REJECT	身上有疟原虫 is plain but correct for a graded reader
+58-artemisinin#recipes-3.5	REJECT	因而 is a review point of this story and correct
+58-artemisinin#recipes-4.0	REJECT	经历失败 is fine; EN slight expansion is acceptable
+58-artemisinin#classic-2.4	REJECT	提取青蒿 is common shorthand; the list is understandable
+58-artemisinin#classic-2.8	REJECT	Subject (they) is dropped from context, which is normal; 以便 heads the second clause correctly
+58-artemisinin#classic-3.2	REJECT	找点儿草来喝 refers back to Grandma's idea of squeezing qinghao from the hill; natural speech
+58-artemisinin#191-2.3	REJECT	效果达到了百分之百 is popular-science register; acceptable
+58-artemisinin#191-3.1	REJECT	没有成功的样品 is acceptable
+58-artemisinin#lamp-1.2	FIX	EN: "scientist with three withouts" -> "three-nos scientist"
+58-artemisinin#lamp-3.2	REJECT	Qwen miscounted: the line has 15 characters
+58-artemisinin#lamp-3.5	REJECT	窗口亮着灯 is a normal collocation
+59-zhuangzi#night-1.4	REJECT	好好看过一次太阳 is natural and intended
+59-zhuangzi#night-2.0	REJECT	封 is used for e-mails/letters on a phone (一封邮件)
+59-zhuangzi#night-4.2	REJECT	书皮 is common colloquial for a book cover
+59-zhuangzi#butterfly-4.1	REJECT	飞在……上 is acceptable (cf. 飞在天上)
+59-zhuangzi#cook-1.0	REJECT	搬到了……一张桌子 is natural office speech
+59-zhuangzi#cook-5.1	FIX	ZH: 几乎没有一点厚 -> 几乎没有一点厚度|hòudù|thickness (厚 is not used as a noun)
+59-zhuangzi#wake-4.0	REJECT	Qwen miscounted: 我决定辞职 is 5 characters
+60-grand-canal#stone-1.5	REJECT	不是每一句都在想 is understandable and natural
+60-grand-canal#stone-2.0	REJECT	No slip: the 9 a.m. trip is her daily start, the boat can also run in the afternoon
+60-grand-canal#sui-3.1	REJECT	命令人开河 is grammatical; 下令 is only more formal (便 and 于 are focus words)
+60-grand-canal#sui-5.3	FIX	ZH: 千里的土地还靠着它来往 -> 千里之间的人们还靠着它来往 (land can't come and go); EN adjusted
+60-grand-canal#sui-5.5	REJECT	Deliberate simple parallel; fine
+60-grand-canal#boatman-1.6	REJECT	粮食长在南方 is natural (crops 长)
+60-grand-canal#boatman-3.4	REJECT	Crew on the boat and haulers on the bank both exist; no slip
+60-grand-canal#grain-3.1	REJECT	换路 is explained by the colon (boats vs horses); acceptable
+60-grand-canal#train-1.6	REJECT	这个官 is colloquial but fine
+60-grand-canal#ferry-1.2	REJECT	一根长长的竹子 = a long bamboo pole; normal
+60-grand-canal#ferry-1.3	REJECT	村子 is unmarked for number; "the villages" is an acceptable rendering
+60-grand-canal#ferry-2.1	REJECT	大约从这一年开始 is a deliberate hedge on the date; fine
+60-grand-canal#ferry-3.4	REJECT	把竹子往水里一撑: 撑 makes the pole sense clear
+60-grand-canal#heritage-1.4	REJECT	Full title "Director-General of Grain Transport" is given at grain-1; short form is fine
+60-grand-canal#flow-1.2	FIX	ZH: 明朝后来的东西 -> 明朝后期|hòuqī|late_period 的东西
+60-grand-canal#flow-2.3	FIX	EN: "One by one" -> "Slowly" (慢慢)
+61-companion#box-4.1	FIX	EN: "she found herself funny" -> "she found it funny herself"
+61-companion#dinner-3.6	REJECT	我做的这个 is natural speech
+61-companion#jokes-3.0	REJECT	三路车这条线 is natural colloquial speech (3路车 is the everyday name)
+61-companion#video-5.0	REJECT	The two characters are 老周, which in English is two words ("Old Zhou"); EN is right
+61-companion#video-5.1	REJECT	三路车 is the everyday name for bus No. 3; sentence is clear
+61-companion#video-6.4	REJECT	项目很紧 is common colloquial usage
+61-companion#home-4.5	REJECT	Same joke as jokes-3.0; natural speech
+61-companion#who-2.3	REJECT	一台机器知道的爸爸 is a deliberate, understandable literary phrasing
+61-companion#who-5.4	REJECT	打开手机 is everyday usage; EN fine
+61-companion#who-6.6	FIX	ZH: 它们 -> 他们 (the pair includes his mother)
+61-companion#who-7.0	REJECT	同一个时候 is acceptable; 与此同时 is only more formal
